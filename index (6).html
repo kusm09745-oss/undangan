@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan - Herlinda Rofifah & Heru Susilo</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Great Vibes, Cinzel, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tone.js untuk Musik Instrumental Lembut (Tanpa URL Eksternal) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: {
+              50: '#FAF6EE',
+              100: '#F5EDDC',
+              200: '#F2E5C6',
+              300: '#E7D1A1',
+            },
+            gold: {
+              300: '#E5C675',
+              400: '#C59B27',
+              500: '#B0851B',
+              600: '#9B7415',
+              700: '#7B5A0D',
+            },
+            maroon: {
+              600: '#A5242B',
+              700: '#8B1E24',
+              800: '#6E151A',
+              900: '#520E12',
+            },
+            charcoal: {
+              700: '#4A3B2C',
+              800: '#3A2D21',
+              900: '#2B2118',
+            }
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            cinzel: ['"Cinzel"', 'serif'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-soft': '0 12px 36px -6px rgba(155, 116, 21, 0.18)',
+            'maroon-soft': '0 10px 28px -6px rgba(139, 30, 36, 0.25)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Latar Sutra Krem Gading dengan Pola Klasik Halus */
+    .bg-silk-ivory {
+      background-color: #FAF6EE;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(197, 155, 39, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 88% 80%, rgba(139, 30, 36, 0.06) 0%, transparent 45%),
+        url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c59b27' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Tekstur Gradien Emas Antik */
+    .text-antique-gold {
+      background: linear-gradient(135deg, #7B5A0D 0%, #C59B27 45%, #9B7415 80%, #684B08 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Tipografi "Undangan" Merah Maroon dengan Outline Putih/Emas ala Kartu Cetak */
+    .title-card-maroon {
+      color: #8B1E24;
+      text-shadow:
+        0 2px 0 #FFFFFF,
+        0 -1px 0 #FFFFFF,
+        1px 0 0 #FFFFFF,
+        -1px 0 0 #FFFFFF,
+        0 4px 12px rgba(139, 30, 36, 0.25);
+    }
+
+    .btn-gold-luxury {
+      background: linear-gradient(135deg, #B88B1C 0%, #D9B243 50%, #9B7415 100%);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-gold-luxury:hover {
+      background: linear-gradient(135deg, #A37A16 0%, #C59B27 50%, #83610F 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -6px rgba(155, 116, 21, 0.45);
+    }
+
+    /* Animasi Mengambang & Cincin Berdenyut */
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-gentle {
+      animation: floatGentle 5s ease-in-out infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      70% { transform: scale(1.28); opacity: 0; }
+      100% { transform: scale(0.95); opacity: 0; }
+    }
+    .animate-pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid #C59B27;
+      animation: pulseRing 2.2s infinite;
+    }
+
+    /* Kelopak Emas Jatuh Saat Membuka Undangan */
+    @keyframes petalFall {
+      0% {
+        transform: translateY(-10vh) rotate(0deg) scale(0.8);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(540deg) scale(1.1);
+        opacity: 0;
+      }
+    }
+    .gold-petal {
+      position: fixed;
+      top: -20px;
+      z-index: 90;
+      pointer-events: none;
+      animation: petalFall linear forwards;
+    }
+
+    /* Animasi Reveal Saat Scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s ease-out, transform 0.75s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar Emas */
+    .gold-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .gold-scrollbar::-webkit-scrollbar-track {
+      background: #F5EDDC;
+      border-radius: 8px;
+    }
+    .gold-scrollbar::-webkit-scrollbar-thumb {
+      background: #C59B27;
+      border-radius: 8px;
+    }
+    .gold-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #9B7415;
+    }
+
+    /* Transisi Tirai Sampul Depan */
+    #coverOverlay {
+      transition: transform 0.9s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.85s ease;
+    }
+    #coverOverlay.opened {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-silk-ivory text-charcoal-900 font-sans antialiased selection:bg-maroon-700 selection:text-white overflow-x-hidden">
+
+  <!-- Toast Notification (Pengganti alert()) -->
+  <div id="toastNotification" class="fixed top-5 left-1/2 -translate-x-1/2 z-[100] hidden items-center gap-2.5 bg-charcoal-900 text-ivory-50 border border-gold-400 px-5 py-3 rounded-full shadow-2xl text-xs sm:text-sm font-medium transition-all duration-300">
+    <i class="fa-solid fa-circle-check text-gold-400"></i>
+    <span id="toastMessage">Notifikasi</span>
+  </div>
+
+  <!-- =========================================================
+       1. COVER / SAMPUL DEPAN (FULL-SCREEN OVERLAY)
+       ========================================================= -->
+  <section id="coverOverlay" class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-b from-[#F2E5C6] via-[#FAF6EE] to-[#F2E5C6] p-3 sm:p-6 overflow-y-auto">
+    <!-- Ornamen Sudut Floral & Emas SVG -->
+    <svg class="fixed top-0 left-0 w-36 h-36 sm:w-56 sm:h-56 text-gold-400/45 pointer-events-none" viewBox="0 0 220 220" fill="none">
+      <path d="M0 0 C110 12, 160 65, 200 200 C125 145, 55 120, 0 200 Z" fill="currentColor" opacity="0.22"/>
+      <path d="M14 14 C95 25, 140 75, 175 175" stroke="#9B7415" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="52" cy="52" r="20" fill="#FAF6EE" stroke="#C59B27" stroke-width="1.5"/>
+      <circle cx="52" cy="52" r="7" fill="#C59B27"/>
+      <circle cx="92" cy="30" r="12" fill="#FFFFFF" stroke="#C59B27" stroke-width="1.2"/>
+      <circle cx="30" cy="92" r="12" fill="#FFFFFF" stroke="#C59B27" stroke-width="1.2"/>
+    </svg>
+    <svg class="fixed bottom-0 right-0 w-36 h-36 sm:w-56 sm:h-56 text-gold-400/45 rotate-180 pointer-events-none" viewBox="0 0 220 220" fill="none">
+      <path d="M0 0 C110 12, 160 65, 200 200 C125 145, 55 120, 0 200 Z" fill="currentColor" opacity="0.22"/>
+      <path d="M14 14 C95 25, 140 75, 175 175" stroke="#9B7415" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="52" cy="52" r="20" fill="#FAF6EE" stroke="#C59B27" stroke-width="1.5"/>
+      <circle cx="52" cy="52" r="7" fill="#C59B27"/>
+      <circle cx="92" cy="30" r="12" fill="#FFFFFF" stroke="#C59B27" stroke-width="1.2"/>
+      <circle cx="30" cy="92" r="12" fill="#FFFFFF" stroke="#C59B27" stroke-width="1.2"/>
+    </svg>
+
+    <!-- Kartu Sampul Utama (Meniru Halaman Depan Kartu Undangan) -->
+    <div class="relative w-full max-w-lg mx-auto bg-gradient-to-b from-white/95 via-[#FAF6EE]/95 to-[#F2E5C6]/90 backdrop-blur-md border-2 border-gold-400 rounded-3xl p-5 sm:p-8 text-center shadow-gold-soft my-auto">
+      <div class="absolute inset-2 border border-gold-600/30 rounded-2xl pointer-events-none"></div>
+
+      <!-- Header Script "Undangan" & Subjudul Tanggal -->
+      <h1 class="font-script text-5xl sm:text-7xl title-card-maroon leading-none pt-1">
+        Undangan
+      </h1>
+      <div class="mt-1 inline-block px-4 py-1 rounded-full bg-white/90 border border-gold-400/60 shadow-2xs">
+        <p class="font-serif text-xs sm:text-sm font-bold text-charcoal-900 tracking-wide">
+          19 - 20 Desember 2026
+        </p>
+      </div>
+
+      <!-- Kotak Highlight Tuan Rumah (Persis Seperti Sampul Depan Kartu) -->
+      <div class="mt-4 bg-white/85 border border-gold-400/60 rounded-2xl p-3.5 sm:p-4 shadow-sm">
+        <h2 class="font-cinzel text-base sm:text-xl font-extrabold text-maroon-700 tracking-wide">
+          BPK. H. ATIM HE
+        </h2>
+        <p class="text-[11px] sm:text-xs font-extrabold text-maroon-700 uppercase tracking-wider mt-0.5">
+          SEKDES TELUKBUYUNG / PIM. NEW RDK MUSIK
+        </p>
+        <p class="text-xs sm:text-sm font-semibold text-charcoal-900 mt-0.5">
+          Kel. Besar Bpk. H. Enin &amp; Ibu Hj. Natih
+        </p>
+
+        <div class="w-16 h-[1px] bg-gold-400/60 mx-auto my-2"></div>
+
+        <h2 class="font-cinzel text-base sm:text-xl font-extrabold text-maroon-700 tracking-wide">
+          IBU Hj. ANITA
+        </h2>
+        <p class="text-xs sm:text-sm font-semibold text-charcoal-900 mt-0.5">
+          Kel. Besar Bpk. Ust. Nurdin &amp; Ibu Upit
+        </p>
+
+        <div class="mt-2.5 pt-2 border-t border-gold-400/30 text-[11px] sm:text-xs font-semibold text-charcoal-800 leading-snug">
+          Dusun Pakis I RT.002 RW. 005<br />
+          Desa Tanjungpakis Kec. Pakisjaya - Karawang
+        </div>
+      </div>
+
+      <!-- Kotak Nama Tamu Personal (?to=...) + Ikon Quick-Edit -->
+      <div class="mt-4 bg-white border-2 border-gold-400 rounded-2xl p-3.5 sm:p-4 shadow-inner relative">
+        <p class="text-[11px] sm:text-xs font-bold text-charcoal-800">
+          Kepada Yth. Bapak/Ibu/Saudara(i) :
+        </p>
+
+        <!-- Tampilan Nama Tamu -->
+        <div id="guestDisplayWrapper" class="mt-1.5 flex items-center justify-center gap-2">
+          <p id="guestNameCover" class="font-serif text-base sm:text-lg font-bold text-maroon-700 break-words">
+            Bapak/Ibu/Saudara(i) Tamu Undangan
+          </p>
+          <button id="editGuestInlineBtn" type="button" title="Ubah Nama Tamu untuk Pratinjau"
+            class="w-7 h-7 rounded-full bg-ivory-100 hover:bg-ivory-200 text-gold-700 border border-gold-400/50 flex items-center justify-center text-xs transition cursor-pointer shrink-0">
+            <i class="fa-solid fa-pen"></i>
+          </button>
+        </div>
+
+        <!-- Form Quick-Edit Inline (Tersembunyi Awalnya) -->
+        <div id="guestEditInlineWrapper" class="hidden mt-2 flex items-center gap-1.5">
+          <input type="text" id="inlineGuestInput" placeholder="Ketik nama tamu..."
+            class="flex-1 px-3 py-1.5 text-xs sm:text-sm bg-ivory-50 border border-gold-400 rounded-xl text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400" />
+          <button id="saveInlineGuestBtn" type="button"
+            class="px-3 py-1.5 bg-maroon-700 hover:bg-maroon-800 text-white text-xs font-semibold rounded-xl cursor-pointer">
+            Simpan
+          </button>
+        </div>
+      </div>
+
+      <!-- Tombol CTA Emas Buka Undangan -->
+      <button id="openInvitationBtn" type="button"
+        class="mt-5 w-full sm:w-auto btn-gold-luxury text-white font-bold px-8 py-3.5 rounded-full shadow-lg inline-flex items-center justify-center gap-2.5 text-sm sm:text-base cursor-pointer focus:outline-none focus:ring-4 focus:ring-gold-400/40">
+        <i class="fa-solid fa-envelope-open-text"></i>
+        <span>Buka Undangan</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TOMBOL AUDIO MELAYANG & NAVIGASI BAWAH MOBILE
+       ========================================================= -->
+  <button id="musicToggleBtn" type="button" aria-label="Putar atau Jeda Musik" title="Putar / Jeda Musik Latar"
+    class="fixed bottom-20 sm:bottom-6 right-4 sm:right-6 z-40 w-12 h-12 rounded-full bg-maroon-700 text-ivory-50 border-2 border-gold-300 shadow-xl flex items-center justify-center hover:scale-105 transition-transform cursor-pointer">
+    <i id="musicIcon" class="fa-solid fa-music text-base"></i>
+  </button>
+
+  <!-- Navigasi Cepat Melayang (Sampul, Mempelai, Acara, Keluarga, Ucapan) -->
+  <nav class="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-md border border-gold-400/60 rounded-full px-2.5 py-1.5 shadow-gold-soft flex items-center gap-1 sm:gap-2 max-w-[96vw]">
+    <button type="button" id="reopenCoverNavBtn" class="px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-charcoal-800 hover:bg-ivory-100 hover:text-maroon-700 transition flex items-center gap-1.5 cursor-pointer">
+      <i class="fa-solid fa-envelope text-gold-600"></i>
+      <span class="hidden sm:inline">Sampul</span>
+    </button>
+    <a href="#mempelai" class="px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-charcoal-800 hover:bg-ivory-100 hover:text-maroon-700 transition flex items-center gap-1.5">
+      <i class="fa-solid fa-heart text-maroon-700"></i>
+      <span class="hidden sm:inline">Mempelai</span>
+    </a>
+    <a href="#acara" class="px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-charcoal-800 hover:bg-ivory-100 hover:text-maroon-700 transition flex items-center gap-1.5">
+      <i class="fa-solid fa-calendar-days text-gold-600"></i>
+      <span class="hidden sm:inline">Acara</span>
+    </a>
+    <a href="#keluarga" class="px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-charcoal-800 hover:bg-ivory-100 hover:text-maroon-700 transition flex items-center gap-1.5">
+      <i class="fa-solid fa-users text-gold-600"></i>
+      <span class="hidden sm:inline">Keluarga</span>
+    </a>
+    <a href="#ucapan" class="px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-charcoal-800 hover:bg-ivory-100 hover:text-maroon-700 transition flex items-center gap-1.5">
+      <i class="fa-solid fa-comment-dots text-maroon-700"></i>
+      <span class="hidden sm:inline">Ucapan</span>
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       KONTEN UTAMA UNDANGAN
+       ========================================================= -->
+  <main id="mainContent" class="pb-24">
+
+    <!-- 2. HERO & COUNTDOWN SECTION (BINGKAI LENGKUNG EMAS + MONOGRAM H & H) -->
+    <header id="hero" class="relative pt-10 pb-12 sm:pt-16 sm:pb-16 px-4 overflow-hidden">
+      <div class="max-w-3xl mx-auto text-center">
+        <!-- Bingkai Lengkung Emas (Arched Frame) -->
+        <div class="relative bg-gradient-to-b from-white via-[#FAF6EE] to-[#F2E5C6]/80 border-2 border-gold-400 rounded-t-[9rem] sm:rounded-t-[13rem] rounded-b-3xl p-6 sm:p-12 shadow-gold-soft">
+          <div class="absolute inset-2.5 border border-gold-600/30 rounded-t-[8.5rem] sm:rounded-t-[12.5rem] rounded-b-2xl pointer-events-none"></div>
+
+          <!-- Header Undangan -->
+          <p class="font-script text-4xl sm:text-6xl title-card-maroon leading-none mt-2">
+            Undangan
+          </p>
+          <p class="text-xs sm:text-sm font-bold text-charcoal-800 mt-1">
+            Tasyakuran Pernikahan
+          </p>
+
+          <!-- Monogram H & H dengan Cincin Kembar Emas (Intertwined Gold Rings) -->
+          <div class="relative w-36 h-36 sm:w-44 sm:h-44 mx-auto my-5 rounded-full bg-gradient-to-br from-[#F2E5C6] via-white to-[#E7D1A1] border-2 border-gold-400 shadow-md flex flex-col items-center justify-center animate-float-gentle">
+            <!-- SVG Cincin Kembar Berbentuk Hati di Atas -->
+            <svg class="w-16 h-10 text-gold-500 mb-0.5" viewBox="0 0 90 52" fill="none">
+              <circle cx="34" cy="28" r="16" stroke="#C59B27" stroke-width="2.5"/>
+              <circle cx="56" cy="28" r="16" stroke="#9B7415" stroke-width="2.5"/>
+              <path d="M45 6 C42 2, 36 4, 36 9 C36 14, 45 20, 45 20 C45 20, 54 14, 54 9 C54 4, 48 2, 45 6 Z" fill="#8B1E24"/>
+            </svg>
+            <div class="font-cinzel text-2xl sm:text-3xl font-extrabold text-maroon-700 tracking-widest">
+              H <span class="font-script text-gold-600 text-3xl sm:text-4xl">&amp;</span> H
+            </div>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-charcoal-700 font-bold mt-0.5">
+              19 &bull; 12 &bull; 2026
+            </span>
+          </div>
+
+          <!-- Ringkasan Tuan Rumah -->
+          <div class="max-w-xl mx-auto bg-white/80 border border-gold-400/50 rounded-2xl p-4 shadow-2xs">
+            <p class="font-cinzel text-sm sm:text-base font-extrabold text-maroon-700">
+              BPK. H. ATIM HE <span class="text-charcoal-800 font-sans font-semibold text-xs block sm:inline">(Sekdes Telukbuyung / Pim. New RDK Musik)</span>
+            </p>
+            <p class="text-xs text-charcoal-700">Kel. Besar Bpk. H. Enin &amp; Ibu Hj. Natih</p>
+            <p class="font-cinzel text-sm sm:text-base font-extrabold text-maroon-700 mt-2">
+              IBU Hj. ANITA
+            </p>
+            <p class="text-xs text-charcoal-700">Kel. Besar Bpk. Ust. Nurdin &amp; Ibu Upit</p>
+          </div>
+
+          <!-- Countdown Timer Real-Time (Target: 19 Desember 2026 19:00 WIB) -->
+          <div class="mt-7 pt-5 border-t border-gold-400/40">
+            <p class="text-xs uppercase tracking-[0.22em] text-maroon-700 font-bold mb-3.5">
+              Menuju Malam Resepsi (19 Des 2026 &bull; 19:00 WIB)
+            </p>
+            <div class="grid grid-cols-4 gap-2 sm:gap-3.5 max-w-md mx-auto">
+              <div class="bg-white border border-gold-400/60 rounded-2xl p-2.5 sm:p-3.5 shadow-sm">
+                <span id="cdDays" class="block font-cinzel text-xl sm:text-3xl font-extrabold text-maroon-700">00</span>
+                <span class="text-[10px] sm:text-xs uppercase tracking-wider text-charcoal-700 font-bold">Hari</span>
+              </div>
+              <div class="bg-white border border-gold-400/60 rounded-2xl p-2.5 sm:p-3.5 shadow-sm">
+                <span id="cdHours" class="block font-cinzel text-xl sm:text-3xl font-extrabold text-maroon-700">00</span>
+                <span class="text-[10px] sm:text-xs uppercase tracking-wider text-charcoal-700 font-bold">Jam</span>
+              </div>
+              <div class="bg-white border border-gold-400/60 rounded-2xl p-2.5 sm:p-3.5 shadow-sm">
+                <span id="cdMinutes" class="block font-cinzel text-xl sm:text-3xl font-extrabold text-maroon-700">00</span>
+                <span class="text-[10px] sm:text-xs uppercase tracking-wider text-charcoal-700 font-bold">Menit</span>
+              </div>
+              <div class="bg-white border border-gold-400/60 rounded-2xl p-2.5 sm:p-3.5 shadow-sm">
+                <span id="cdSeconds" class="block font-cinzel text-xl sm:text-3xl font-extrabold text-gold-600">00</span>
+                <span class="text-[10px] sm:text-xs uppercase tracking-wider text-charcoal-700 font-bold">Detik</span>
+              </div>
+            </div>
+            <p id="countdownStatus" class="mt-2.5 text-xs text-charcoal-700 italic"></p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. MEMPELAI & SALAM PEMBUKA (HALAMAN DALAM KARTU) -->
+    <section id="mempelai" class="py-10 sm:py-14 px-4 reveal">
+      <div class="max-w-4xl mx-auto">
+        <div class="relative bg-white/95 border-2 border-gold-400/60 rounded-3xl p-6 sm:p-11 shadow-gold-soft text-center">
+          <!-- Dateline Persis Seperti Kartu -->
+          <p class="font-serif italic text-xs sm:text-sm text-charcoal-700 mb-3">
+            Tanjungpakis, Desember 2026
+          </p>
+
+          <h3 class="font-serif italic text-lg sm:text-xl font-bold text-charcoal-900">
+            Assalamu’alaikum Wr. Wb.
+          </h3>
+          <p class="mt-2.5 text-sm sm:text-base text-charcoal-800 max-w-2xl mx-auto leading-relaxed">
+            Dengan mengharap Rahmat dan Ridho Allah SWT. kami bermaksud menyelenggarakan Tasyakuran Pernikahan Anak kami:
+          </p>
+
+          <!-- Header Script "Menikah" -->
+          <div class="mt-6 mb-4">
+            <span class="font-script text-5xl sm:text-6xl text-antique-gold inline-block">
+              Menikah
+            </span>
+          </div>
+
+          <!-- Kartu Mempelai Wanita & Pria -->
+          <div class="grid grid-cols-1 md:grid-cols-11 gap-5 items-center mt-2">
+            <!-- Mempelai Wanita -->
+            <div class="md:col-span-5 bg-gradient-to-b from-ivory-50 to-ivory-100 border border-gold-400/60 rounded-2xl p-6 shadow-sm">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-gold-600 font-bold">Mempelai Wanita</span>
+              <h4 class="mt-2 font-cinzel text-2xl sm:text-3xl font-extrabold text-maroon-700 tracking-wide leading-tight">
+                HERLINDA ROFIFAH
+              </h4>
+              <div class="w-14 h-[1.5px] bg-gold-400 mx-auto my-3"></div>
+              <p class="text-xs sm:text-sm text-charcoal-800 font-medium leading-relaxed">
+                Putri Ke 2 <strong class="text-charcoal-900 font-bold">Bpk. H. Atim HE</strong> &amp; <strong class="text-charcoal-900 font-bold">Ibu Hj. Anita</strong>
+              </p>
+            </div>
+
+            <!-- Penghubung "dengan" -->
+            <div class="md:col-span-1 flex flex-col items-center justify-center">
+              <span class="font-serif italic text-base sm:text-lg font-bold text-charcoal-800">dengan</span>
+            </div>
+
+            <!-- Mempelai Pria -->
+            <div class="md:col-span-5 bg-gradient-to-b from-ivory-50 to-ivory-100 border border-gold-400/60 rounded-2xl p-6 shadow-sm">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-gold-600 font-bold">Mempelai Pria</span>
+              <h4 class="mt-2 font-cinzel text-2xl sm:text-3xl font-extrabold text-maroon-700 tracking-wide leading-tight">
+                HERU SUSILO
+              </h4>
+              <div class="w-14 h-[1.5px] bg-gold-400 mx-auto my-3"></div>
+              <p class="text-xs sm:text-sm text-charcoal-800 font-medium leading-relaxed">
+                Putra Ke 2 <strong class="text-charcoal-900 font-bold">Bpk. Ripin</strong> &amp; <strong class="text-charcoal-900 font-bold">Ibu Tirah</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WAKTU, TEMPAT & HIBURAN SECTION -->
+    <section id="acara" class="py-10 sm:py-14 px-4 reveal">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <p class="font-serif italic text-sm sm:text-base text-charcoal-800">
+            yang Insya Allah akan dilaksanakan pada :
+          </p>
+          <h3 class="mt-1 font-cinzel text-2xl sm:text-3xl font-extrabold text-maroon-700">
+            Waktu, Tempat &amp; Hiburan
+          </h3>
+          <div class="w-20 h-[2px] bg-gold-400 mx-auto mt-2.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Kolom Kiri: Waktu & Hiburan Special Card -->
+          <div class="bg-white/95 border-2 border-gold-400/60 rounded-3xl p-6 sm:p-8 shadow-gold-soft flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivory-100 border border-gold-400/40 text-maroon-700 text-xs font-bold uppercase tracking-wider mb-4">
+                <i class="fa-regular fa-calendar-check"></i>
+                <span>Jadwal Tasyakuran</span>
+              </div>
+
+              <div class="space-y-1.5">
+                <p class="font-cinzel text-lg sm:text-xl font-extrabold text-maroon-700 tracking-wide">
+                  HARI : SABTU MALAM MINGGU
+                </p>
+                <p class="font-serif text-lg sm:text-xl font-bold text-maroon-700">
+                  Tanggal : 19 - 20 Desember 2026
+                </p>
+                <p class="font-serif text-base sm:text-lg font-bold text-charcoal-900">
+                  10 - 11 Rajab 1448 H
+                </p>
+              </div>
+
+              <!-- Hiburan Special Card (Gaya Emblem Emas & Merah Maroon RDK Musik) -->
+              <div class="mt-6 rounded-2xl bg-gradient-to-r from-[#2B2118] via-[#4A1216] to-[#2B2118] p-4 sm:p-5 border-2 border-gold-400 shadow-maroon-soft text-center relative overflow-hidden">
+                <div class="inline-block px-3 py-0.5 rounded-full bg-maroon-700 text-gold-300 text-[10px] font-extrabold uppercase tracking-[0.2em] border border-gold-400/50 mb-1.5">
+                  HIBURAN : DANGDUT FULL
+                </div>
+                <div class="flex items-center justify-center gap-2.5 mt-1">
+                  <span class="w-9 h-9 rounded-full bg-gold-400/20 border border-gold-400 flex items-center justify-center text-gold-300 shrink-0">
+                    <i class="fa-solid fa-music"></i>
+                  </span>
+                  <div class="text-left">
+                    <p class="font-cinzel text-lg sm:text-xl font-extrabold text-gold-300 tracking-wider leading-none">
+                      NEW RDK MUSIK
+                    </p>
+                    <p class="text-[11px] text-ivory-200 mt-1">
+                      Pimp. Bpk. H. Atim HE &bull; Telukbuyung - Pakisjaya
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tombol Google Calendar & Unduh .ICS -->
+            <div class="mt-6 pt-5 border-t border-gold-400/30 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tasyakuran+Pernikahan+Herlinda+Rofifah+%26+Heru+Susilo&dates=20261219T190000/20261220T220000&details=Tasyakuran+Pernikahan+Herlinda+Rofifah+(Putri+Ke+2+Bpk.+H.+Atim+HE+%26+Ibu+Hj.+Anita)+dengan+Heru+Susilo+(Putra+Ke+2+Bpk.+Ripin+%26+Ibu+Tirah).+Hiburan:+DANGDUT+FULL+-+NEW+RDK+MUSIK.&location=Dusun+Pakis+I+RT.002+RW.005,+Desa+Tanjungpakis+Kec.+Pakisjaya+-+Karawang"
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-gold-luxury text-white text-xs font-bold py-3 px-3.5 rounded-xl text-center inline-flex items-center justify-center gap-2 shadow">
+                <i class="fa-brands fa-google"></i>
+                <span>Simpan ke Google Calendar</span>
+              </a>
+              <button id="downloadIcsBtn" type="button"
+                class="bg-ivory-100 hover:bg-ivory-200 text-charcoal-900 border border-gold-400 text-xs font-bold py-3 px-3.5 rounded-xl text-center inline-flex items-center justify-center gap-2 transition cursor-pointer">
+                <i class="fa-solid fa-calendar-plus text-maroon-700"></i>
+                <span>Unduh Kalender (.ics)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Lokasi & Google Maps -->
+          <div class="bg-white/95 border-2 border-gold-400/60 rounded-3xl p-6 sm:p-8 shadow-gold-soft flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivory-100 border border-gold-400/40 text-maroon-700 text-xs font-bold uppercase tracking-wider mb-4">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Alamat Acara</span>
+              </div>
+
+              <h4 class="font-serif text-lg sm:text-xl font-extrabold text-maroon-700 leading-snug">
+                Alamat : Dusun Pakis I RT.002 RW. 005
+              </h4>
+              <p class="mt-1 font-serif text-base sm:text-lg font-bold text-maroon-700">
+                Desa Tanjungpakis Kec. Pakisjaya - Karawang
+              </p>
+
+              <!-- Embed Peta -->
+              <div class="mt-4 rounded-2xl overflow-hidden border border-gold-400/60 h-40 bg-ivory-100">
+                <iframe
+                  title="Peta Lokasi Dusun Pakis I Desa Tanjungpakis Pakisjaya Karawang"
+                  src="https://maps.google.com/maps?q=Tanjungpakis,+Pakisjaya,+Karawang&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  class="w-full h-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+
+            <!-- Tombol Buka Google Maps -->
+            <div class="mt-6 pt-5 border-t border-gold-400/30">
+              <a href="https://www.google.com/maps/search/?api=1&query=Dusun+Pakis+I+Desa+Tanjungpakis+Pakisjaya+Karawang"
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full bg-maroon-700 hover:bg-maroon-800 text-white text-xs sm:text-sm font-bold py-3 px-5 rounded-xl text-center inline-flex items-center justify-center gap-2 transition shadow">
+                <i class="fa-solid fa-map-location-dot text-gold-300"></i>
+                <span>Buka Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HORMAT KAMI & DAFTAR LENGKAP KELUARGA / TURUT MENGUNDANG -->
+    <section id="keluarga" class="py-10 sm:py-14 px-4 reveal">
+      <div class="max-w-4xl mx-auto">
+        <!-- Ucapan Penutup & Hormat Kami -->
+        <div class="bg-gradient-to-b from-white via-[#FAF6EE] to-[#F2E5C6]/75 border-2 border-gold-400/60 rounded-3xl p-6 sm:p-10 shadow-gold-soft text-center">
+          <p class="text-sm sm:text-base text-charcoal-800 max-w-2xl mx-auto leading-relaxed">
+            Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i. berkenan hadir untuk memberikan doa restu kepada kami.
+          </p>
+          <p class="mt-2.5 text-sm sm:text-base text-charcoal-800">
+            Atas kehadiran dan doa restunya kami ucapkan terima kasih.
+          </p>
+          <p class="mt-3 font-serif italic text-lg sm:text-xl font-bold text-charcoal-900">
+            Wassalamu’alaikum Wr. Wb.
+          </p>
+
+          <div class="w-20 h-[1.5px] bg-gold-400 mx-auto my-5"></div>
+
+          <span class="uppercase tracking-[0.25em] text-xs font-bold text-gold-600">Hormat Kami,</span>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
+            <div class="bg-white/95 border border-gold-400/50 rounded-2xl p-5 shadow-xs">
+              <h4 class="font-cinzel text-lg sm:text-xl font-extrabold text-maroon-700">
+                BPK. H. ATIM HE
+              </h4>
+              <p class="text-xs font-bold text-charcoal-800 uppercase tracking-wide mt-0.5">
+                (Sekdes Telukbuyung / Pim. New RDK Musik)
+              </p>
+              <p class="text-xs sm:text-sm text-charcoal-700 mt-2">
+                Kel. Besar <strong class="text-charcoal-900">Bpk. H. Enin</strong> &amp; <strong class="text-charcoal-900">Ibu Hj. Natih</strong>
+              </p>
+            </div>
+
+            <div class="bg-white/95 border border-gold-400/50 rounded-2xl p-5 shadow-xs">
+              <h4 class="font-cinzel text-lg sm:text-xl font-extrabold text-maroon-700">
+                IBU HJ. ANITA
+              </h4>
+              <p class="text-xs font-bold text-charcoal-800 uppercase tracking-wide mt-0.5">
+                Ibunda Mempelai Wanita
+              </p>
+              <p class="text-xs sm:text-sm text-charcoal-700 mt-2">
+                Kel. Besar <strong class="text-charcoal-900">Bpk. Ust. Nurdin</strong> &amp; <strong class="text-charcoal-900">Ibu Upit</strong>
+              </p>
+            </div>
+          </div>
+
+          <p class="mt-4 font-serif italic text-base font-bold text-charcoal-900">
+            Sekeluarga
+          </p>
+        </div>
+
+        <!-- Direktori Pencarian & Tab Pengangkat Hajat / Penanggung Jawab / Turut Mengundang -->
+        <div class="mt-8 bg-white/95 border-2 border-gold-400/60 rounded-3xl p-5 sm:p-8 shadow-gold-soft">
+          <div class="text-center mb-6">
+            <span class="uppercase tracking-[0.22em] text-xs font-bold text-gold-600">Daftar Lengkap Keluarga &amp; Tokoh</span>
+            <h3 class="mt-1 font-cinzel text-xl sm:text-3xl font-extrabold text-maroon-700">
+              Turut Mengundang &amp; Panitia Hajat
+            </h3>
+            <p class="mt-1 text-xs sm:text-sm text-charcoal-700">
+              Gunakan pencarian atau pilih kategori sesuai susunan kartu undangan
+            </p>
+          </div>
+
+          <!-- Input Pencarian -->
+          <div class="relative max-w-md mx-auto mb-6">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gold-600 text-sm"></i>
+            <input
+              type="text"
+              id="inviteeSearchInput"
+              placeholder="Cari nama tamu / keluarga..."
+              class="w-full pl-10 pr-10 py-2.5 bg-ivory-50 border border-gold-400 rounded-full text-xs sm:text-sm text-charcoal-900 placeholder-charcoal-700/60 focus:outline-none focus:ring-2 focus:ring-gold-400"
+            />
+            <button id="clearSearchBtn" type="button" class="hidden absolute right-3.5 top-1/2 -translate-y-1/2 text-charcoal-700 hover:text-maroon-700 text-xs cursor-pointer">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <!-- 4 Tab Kategori -->
+          <div class="flex flex-wrap justify-center gap-2 mb-6" role="tablist">
+            <button type="button" data-tab="pengangkat" class="family-tab active px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-maroon-700 text-white shadow">
+              Pengangkat Hajat (9)
+            </button>
+            <button type="button" data-tab="penanggung" class="family-tab px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-ivory-100 text-charcoal-800 hover:bg-ivory-200 border border-gold-400/50">
+              Penanggung Jawab Hajat (12)
+            </button>
+            <button type="button" data-tab="turutUtama" class="family-tab px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-ivory-100 text-charcoal-800 hover:bg-ivory-200 border border-gold-400/50">
+              Turut Mengundang - Utama (47)
+            </button>
+            <button type="button" data-tab="turutWilayah" class="family-tab px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-ivory-100 text-charcoal-800 hover:bg-ivory-200 border border-gold-400/50">
+              Keluarga &amp; Pejabat Wilayah (14)
+            </button>
+          </div>
+
+          <!-- Daftar Nama -->
+          <div class="bg-ivory-50 border border-gold-400/40 rounded-2xl p-4 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gold-400/30 pb-3 mb-4">
+              <h4 id="activeCategoryTitle" class="font-cinzel text-base sm:text-lg font-extrabold text-maroon-700">
+                Pengangkat Hajat
+              </h4>
+              <span id="activeCategoryCount" class="text-xs font-bold bg-ivory-200 text-charcoal-900 px-3 py-1 rounded-full border border-gold-400/40">
+                9 Nama
+              </span>
+            </div>
+
+            <ul id="familyListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-x-5 gap-y-2 max-h-[430px] overflow-y-auto gold-scrollbar pr-1 text-xs sm:text-sm text-charcoal-900">
+              <!-- Diisi via JavaScript -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BUKU TAMU & KONFIRMASI KEHADIRAN (RSVP) -->
+    <section id="ucapan" class="py-10 sm:py-14 px-4 reveal">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <span class="uppercase tracking-[0.25em] text-xs font-bold text-gold-600">RSVP &amp; Doa Restu</span>
+          <h3 class="mt-1 font-cinzel text-2xl sm:text-3xl font-extrabold text-maroon-700">
+            Buku Tamu &amp; Konfirmasi Kehadiran
+          </h3>
+          <p class="mt-1.5 text-xs sm:text-sm text-charcoal-700 max-w-lg mx-auto">
+            Kirimkan konfirmasi kehadiran dan doa restu Anda untuk kedua mempelai.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Form Input RSVP -->
+          <div class="lg:col-span-5 bg-white/95 border-2 border-gold-400/60 rounded-3xl p-6 shadow-gold-soft h-fit">
+            <form id="rsvpForm" class="space-y-3.5">
+              <div>
+                <label for="senderName" class="block text-xs font-bold uppercase tracking-wider text-charcoal-800 mb-1">
+                  Nama Tamu
+                </label>
+                <input
+                  type="text"
+                  id="senderName"
+                  required
+                  placeholder="Masukkan nama Anda"
+                  class="w-full px-3.5 py-2.5 bg-ivory-50 border border-gold-400/60 rounded-xl text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="attendanceStatus" class="block text-xs font-bold uppercase tracking-wider text-charcoal-800 mb-1">
+                    Status Kehadiran
+                  </label>
+                  <select
+                    id="attendanceStatus"
+                    class="w-full px-3 py-2.5 bg-ivory-50 border border-gold-400/60 rounded-xl text-xs sm:text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                  >
+                    <option value="Hadir">Hadir</option>
+                    <option value="Berhalangan Hadir">Berhalangan Hadir</option>
+                    <option value="Ragu-ragu">Ragu-ragu</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="guestCount" class="block text-xs font-bold uppercase tracking-wider text-charcoal-800 mb-1">
+                    Jumlah Tamu
+                  </label>
+                  <select
+                    id="guestCount"
+                    class="w-full px-3 py-2.5 bg-ivory-50 border border-gold-400/60 rounded-xl text-xs sm:text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                  >
+                    <option value="1 Orang">1 Orang</option>
+                    <option value="2 Orang" selected>2 Orang</option>
+                    <option value="3-4 Orang (Keluarga)">3-4 Orang (Keluarga)</option>
+                    <option value="Rombongan">Rombongan</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="senderMessage" class="block text-xs font-bold uppercase tracking-wider text-charcoal-800 mb-1">
+                  Ucapan &amp; Doa Restu
+                </label>
+                <textarea
+                  id="senderMessage"
+                  rows="3"
+                  required
+                  placeholder="Tuliskan ucapan & doa restu untuk Herlinda & Heru..."
+                  class="w-full px-3.5 py-2.5 bg-ivory-50 border border-gold-400/60 rounded-xl text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="w-full btn-gold-luxury text-white font-bold py-3 px-5 rounded-xl shadow inline-flex items-center justify-center gap-2 text-sm cursor-pointer">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Kirim Ucapan &amp; Konfirmasi</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Dinding Ucapan (Wish Wall) -->
+          <div class="lg:col-span-7 bg-white/95 border-2 border-gold-400/60 rounded-3xl p-6 shadow-gold-soft flex flex-col">
+            <div class="flex items-center justify-between border-b border-gold-400/30 pb-3 mb-4">
+              <h4 class="font-cinzel text-base sm:text-lg font-extrabold text-maroon-700">
+                Ucapan &amp; Doa Tamu Undangan
+              </h4>
+              <span id="wishesCounter" class="text-xs font-bold bg-ivory-100 text-maroon-700 border border-gold-400/50 px-3 py-1 rounded-full">
+                0 Ucapan
+              </span>
+            </div>
+
+            <div id="wishesList" class="space-y-3 max-h-[390px] overflow-y-auto gold-scrollbar pr-1">
+              <!-- Diisi via JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GENERATOR LINK UNDANGAN WHATSAPP (SHARE TOOL) -->
+    <section id="bagikan" class="py-10 sm:py-12 px-4 reveal">
+      <div class="max-w-3xl mx-auto bg-gradient-to-br from-[#F2E5C6] via-white to-[#FAF6EE] border-2 border-gold-400 rounded-3xl p-6 sm:p-8 shadow-gold-soft">
+        <div class="text-center mb-5">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-maroon-700">
+            <i class="fa-solid fa-share-nodes"></i> Alat Bagikan Undangan Digital
+          </span>
+          <h3 class="mt-1 font-cinzel text-xl sm:text-2xl font-extrabold text-charcoal-900">
+            Generator Link Undangan WhatsApp
+          </h3>
+          <p class="mt-1 text-xs sm:text-sm text-charcoal-700">
+            Ketik nama tamu untuk membuat tautan personal (<code class="bg-ivory-200 px-1.5 py-0.5 rounded font-semibold">?to=Nama+Tamu</code>) lalu kirim ke WhatsApp.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="customGuestInput" class="block text-xs font-bold uppercase tracking-wider text-charcoal-800 mb-1.5">
+              Nama Tamu yang Diundang
+            </label>
+            <input
+              type="text"
+              id="customGuestInput"
+              placeholder="Contoh: Bpk. H. Janur Hasan & Keluarga"
+              class="w-full px-4 py-3 bg-white border border-gold-400 rounded-xl text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-gold-400"
+            />
+          </div>
+
+          <div class="bg-ivory-50 border border-gold-400/50 rounded-xl p-3">
+            <span class="text-[11px] font-bold text-gold-700 uppercase block mb-1">Tautan Undangan Personal:</span>
+            <input
+              type="text"
+              id="generatedLinkOutput"
+              readonly
+              class="w-full bg-transparent text-xs sm:text-sm text-charcoal-900 font-mono focus:outline-none select-all"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <button id="copyLinkBtn" type="button"
+              class="bg-charcoal-900 hover:bg-charcoal-800 text-gold-300 font-bold py-3 px-4 rounded-xl text-xs sm:text-sm inline-flex items-center justify-center gap-2 transition cursor-pointer shadow">
+              <i class="fa-regular fa-copy"></i>
+              <span>Salin Link</span>
+            </button>
+            <button id="shareWaBtn" type="button"
+              class="bg-[#1F8B4C] hover:bg-[#19733E] text-white font-bold py-3 px-4 rounded-xl text-xs sm:text-sm inline-flex items-center justify-center gap-2 transition cursor-pointer shadow">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Kirim via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER KARTU -->
+    <footer class="pt-6 pb-8 px-4 text-center">
+      <p class="font-script text-3xl sm:text-4xl text-maroon-700">
+        Herlinda Rofifah &amp; Heru Susilo
+      </p>
+      <p class="text-xs font-semibold text-charcoal-700 mt-1">
+        19 - 20 Desember 2026 &bull; Dusun Pakis I, Desa Tanjungpakis, Kec. Pakisjaya - Karawang
+      </p>
+      <p class="mt-3 text-[11px] text-charcoal-700/80 italic">
+        *Mohon maaf apabila ada kesalahan dalam penulisan nama &amp; gelar.
+      </p>
+    </footer>
+  </main>
+
+  <!-- =========================================================
+       JAVASCRIPT INTERAKTIF
+       ========================================================= -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. PARSING PARAMETER URL (?to=Nama+Tamu) & QUICK-EDIT
+    // ---------------------------------------------------------
+    const DEFAULT_GUEST_LABEL = 'Bapak/Ibu/Saudara(i) Tamu Undangan';
+
+    function getGuestNameFromUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const toParam = params.get('to');
+        if (toParam && toParam.trim().length > 0) {
+          return toParam.trim();
+        }
+      } catch (e) {
+        console.warn('Gagal membaca parameter URL:', e);
+      }
+      return DEFAULT_GUEST_LABEL;
+    }
+
+    let currentRecipientName = getGuestNameFromUrl();
+    const guestNameCoverEl = document.getElementById('guestNameCover');
+    const senderNameInputEl = document.getElementById('senderName');
+
+    function applyRecipientName(name) {
+      currentRecipientName = name && name.trim() ? name.trim() : DEFAULT_GUEST_LABEL;
+      if (guestNameCoverEl) {
+        guestNameCoverEl.textContent = currentRecipientName;
+      }
+      if (senderNameInputEl && currentRecipientName !== DEFAULT_GUEST_LABEL) {
+        senderNameInputEl.value = currentRecipientName;
+      }
+    }
+
+    applyRecipientName(currentRecipientName);
+
+    // Quick-edit nama tamu di Cover
+    const editGuestInlineBtn = document.getElementById('editGuestInlineBtn');
+    const guestDisplayWrapper = document.getElementById('guestDisplayWrapper');
+    const guestEditInlineWrapper = document.getElementById('guestEditInlineWrapper');
+    const inlineGuestInput = document.getElementById('inlineGuestInput');
+    const saveInlineGuestBtn = document.getElementById('saveInlineGuestBtn');
+
+    editGuestInlineBtn.addEventListener('click', () => {
+      guestDisplayWrapper.classList.add('hidden');
+      guestEditInlineWrapper.classList.remove('hidden');
+      inlineGuestInput.value = currentRecipientName === DEFAULT_GUEST_LABEL ? '' : currentRecipientName;
+      inlineGuestInput.focus();
+    });
+
+    function commitInlineGuestEdit() {
+      const val = inlineGuestInput.value.trim();
+      applyRecipientName(val || DEFAULT_GUEST_LABEL);
+      guestEditInlineWrapper.classList.add('hidden');
+      guestDisplayWrapper.classList.remove('hidden');
+      showToast('Nama tamu undangan diperbarui');
+    }
+
+    saveInlineGuestBtn.addEventListener('click', commitInlineGuestEdit);
+    inlineGuestInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        commitInlineGuestEdit();
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 2. TOAST NOTIFICATION (PENGGANTI alert())
+    // ---------------------------------------------------------
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toastNotification');
+      const toastMsg = document.getElementById('toastMessage');
+      if (!toast || !toastMsg) return;
+
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // ---------------------------------------------------------
+    // 3. MUSIK LATAR INSTRUMENTAL ROMANTIS / TRADISIONAL (TONE.JS)
+    // ---------------------------------------------------------
+    let isPlayingMusic = false;
+    let musicLoop = null;
+    let synth = null;
+
+    async function initAndPlayMusic() {
+      try {
+        if (typeof Tone === 'undefined') return;
+        await Tone.start();
+
+        if (!synth) {
+          const reverb = new Tone.Reverb({ decay: 4.5, wet: 0.45 }).toDestination();
+          synth = new Tone.PolySynth(Tone.Synth, {
+            oscillator: { type: 'sine' },
+            envelope: {
+              attack: 0.75,
+              decay: 0.5,
+              sustain: 0.45,
+              release: 2.2
+            },
+            volume: -13
+          }).connect(reverb);
+
+          // Progresi melodi instrumental pernikahan lembut
+          const chords = [
+            ['F4', 'A4', 'C5'],
+            ['C4', 'E4', 'G4'],
+            ['D4', 'F4', 'A4'],
+            ['A3', 'C4', 'E4'],
+            ['Bb3', 'D4', 'F4'],
+            ['F3', 'A3', 'C4'],
+            ['Bb3', 'D4', 'G4'],
+            ['C4', 'E4', 'G4']
+          ];
+          let step = 0;
+
+          musicLoop = new Tone.Loop((time) => {
+            const currentChord = chords[step % chords.length];
+            synth.triggerAttackRelease(currentChord, '2n', time);
+            step++;
+          }, '2n');
+        }
+
+        if (!isPlayingMusic) {
+          Tone.Transport.bpm.value = 68;
+          musicLoop.start(0);
+          Tone.Transport.start();
+          isPlayingMusic = true;
+          updateMusicIcon(true);
+        }
+      } catch (err) {
+        console.warn('Audio belum dapat diputar otomatis:', err);
+      }
+    }
+
+    function toggleMusic() {
+      if (!synth) {
+        initAndPlayMusic();
+        return;
+      }
+      if (isPlayingMusic) {
+        Tone.Transport.pause();
+        isPlayingMusic = false;
+        updateMusicIcon(false);
+        showToast('Musik latar dijeda');
+      } else {
+        Tone.Transport.start();
+        isPlayingMusic = true;
+        updateMusicIcon(true);
+        showToast('Musik latar diputar');
+      }
+    }
+
+    function updateMusicIcon(playing) {
+      const btn = document.getElementById('musicToggleBtn');
+      const icon = document.getElementById('musicIcon');
+      if (!btn || !icon) return;
+      if (playing) {
+        icon.className = 'fa-solid fa-compact-disc fa-spin text-lg';
+        btn.classList.add('animate-pulse-ring');
+      } else {
+        icon.className = 'fa-solid fa-play text-base ml-0.5';
+        btn.classList.remove('animate-pulse-ring');
+      }
+    }
+
+    document.getElementById('musicToggleBtn').addEventListener('click', toggleMusic);
+
+    // ---------------------------------------------------------
+    // 4. EFEK KELOPAK EMAS & BUKA/TUTUP TIRAI SAMPUL
+    // ---------------------------------------------------------
+    function spawnGoldPetals() {
+      const colors = ['#C59B27', '#E5C675', '#8B1E24', '#D9B243'];
+      for (let i = 0; i < 28; i++) {
+        const petal = document.createElement('div');
+        petal.className = 'gold-petal';
+        const size = Math.random() * 10 + 8;
+        petal.style.left = `${Math.random() * 100}vw`;
+        petal.style.width = `${size}px`;
+        petal.style.height = `${size * 0.7}px`;
+        petal.style.backgroundColor = colors[i % colors.length];
+        petal.style.borderRadius = '60% 40% 60% 40%';
+        petal.style.animationDuration = `${Math.random() * 2.5 + 2.5}s`;
+        petal.style.animationDelay = `${Math.random() * 0.6}s`;
+        document.body.appendChild(petal);
+        setTimeout(() => petal.remove(), 5500);
+      }
+    }
+
+    const openBtn = document.getElementById('openInvitationBtn');
+    const coverOverlay = document.getElementById('coverOverlay');
+    const reopenCoverNavBtn = document.getElementById('reopenCoverNavBtn');
+
+    document.body.style.overflow = 'hidden';
+
+    openBtn.addEventListener('click', () => {
+      coverOverlay.classList.add('opened');
+      document.body.style.overflow = '';
+      spawnGoldPetals();
+      initAndPlayMusic();
+      triggerRevealCheck();
+    });
+
+    reopenCoverNavBtn.addEventListener('click', () => {
+      coverOverlay.classList.remove('opened');
+      document.body.style.overflow = 'hidden';
+    });
+
+    // ---------------------------------------------------------
+    // 5. COUNTDOWN REAL-TIME (TARGET: 19 DESEMBER 2026 19:00 WIB)
+    // ---------------------------------------------------------
+    const targetEventDate = new Date('2026-12-19T19:00:00+07:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetEventDate - now;
+
+      const daysEl = document.getElementById('cdDays');
+      const hoursEl = document.getElementById('cdHours');
+      const minsEl = document.getElementById('cdMinutes');
+      const secsEl = document.getElementById('cdSeconds');
+      const statusEl = document.getElementById('countdownStatus');
+
+      if (!daysEl) return;
+
+      if (distance <= 0) {
+        daysEl.textContent = '00';
+        hoursEl.textContent = '00';
+        minsEl.textContent = '00';
+        secsEl.textContent = '00';
+        if (statusEl) {
+          statusEl.textContent = 'Acara Tasyakuran Pernikahan Sedang Berlangsung / Telah Terlaksana.';
+        }
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      daysEl.textContent = String(days).padStart(2, '0');
+      hoursEl.textContent = String(hours).padStart(2, '0');
+      minsEl.textContent = String(minutes).padStart(2, '0');
+      secsEl.textContent = String(seconds).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ---------------------------------------------------------
+    // 6. UNDUH FILE KALENDER (.ICS)
+    // ---------------------------------------------------------
+    document.getElementById('downloadIcsBtn').addEventListener('click', () => {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Undangan Pernikahan Herlinda & Heru//ID',
+        'BEGIN:VEVENT',
+        'UID:herlinda-heru-20261219@tanjungpakis.id',
+        'DTSTAMP:20261211T000000Z',
+        'DTSTART:20261219T190000',
+        'DTEND:20261220T220000',
+        'SUMMARY:Tasyakuran Pernikahan Herlinda Rofifah & Heru Susilo',
+        'DESCRIPTION:Tasyakuran Pernikahan Herlinda Rofifah (Putri Ke 2 Bpk. H. Atim HE & Ibu Hj. Anita) dengan Heru Susilo (Putra Ke 2 Bpk. Ripin & Ibu Tirah). HIBURAN: DANGDUT FULL - NEW RDK MUSIK.',
+        'LOCATION:Dusun Pakis I RT.002 RW. 005, Desa Tanjungpakis Kec. Pakisjaya - Karawang',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'Undangan_Herlinda_Heru_19Des2026.ics');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('File kalender (.ics) berhasil diunduh!');
+    });
+
+    // ---------------------------------------------------------
+    // 7. DATA LENGKAP VERBATIM DARI KEDUA HALAMAN KARTU UNDANGAN
+    // ---------------------------------------------------------
+    const familyCategories = {
+      pengangkat: {
+        title: 'Pengangkat Hajat',
+        items: [
+          'Bpk. H. Enin (Orang Tua)',
+          'Bpk. Inan (Orang Tua)',
+          'Bpk. H. Enjum EL - Dabo (Dirut PT. CN)',
+          'Bpk. Drs. Dadang S. Muchtar (Purn Bupati Karawang)',
+          'Ibu Sri Rahayu Agustina, SH (DPR Provinsi Jawa Barat)',
+          'Bpk. Ir. Sri Jaya Midan, M.P. - Sekda Kabupaten Purwakarta',
+          'Bpk. Mia EL-Dabo (DPRD Kabupaten Bekasi)',
+          'Bpk. H. Manta (Orang Tua)',
+          'Bpk. Bripka M. Rifai - Polres Cikarang'
+        ]
+      },
+      penanggung: {
+        title: 'Penanggung Jawab Hajat',
+        items: [
+          'Bpk. Janur Hasan (Kades Telukbuyung Terpilih 2026-2034)',
+          'Bpk. H. Rosidi - Boss ........ Terang',
+          'Ibu Hj. Nayah - Bendahara Umum',
+          'Ibu Hj. Emah HE',
+          'Bpk. Gr. Kusman, S.Pd.',
+          'Bos Tasmun / Bandar Udang - Tanjungpakis',
+          'Bpk. Lupus Banspati',
+          'Bpk. Nana Leo - Ket NKRI',
+          'Bpk. Fikri Perdian, S.Kep',
+          'Sdri. Maemunah Fitriani, SE (Anak) - BPD Desa Telukbuyung',
+          'Bpk. H. BR - Rengas Batujaya',
+          'Bpk. Bos Santo BIMA SAKTI'
+        ]
+      },
+      turutUtama: {
+        title: 'Turut Mengundang - Daftar Utama (Halaman Depan)',
+        items: [
+          'Bpk. Peltu Ahmad Ibrohim - Danpos Ramil Pakisjaya, Batujaya, Tirtajaya',
+          'Bpk. Drs. H. Catong, M.Pd. - Korwildik Wilayah X Kabupaten Karawang',
+          'Bpk. H. Muhamad Sugandi, SE - Kasi Pemerintahan Kec. Pakisjaya',
+          'Bpk. Sardi, SE - Kasie Kes',
+          'Bpk. Muhamad, S.IP, M.Si - Kasie Trantib',
+          'Bpk. Ujang, SE - Kasubag Kepegawaian Kec. Pakisjaya',
+          'Bpk. Asep Karyanto, SM - Kasubag UPP Kec. Pakisjaya',
+          'Bpk. Fazri Hidayat, SH - Ketua Karang Kecamatan Pakisjaya',
+          'Bpk. Ahmad Fauzi, Amd.Kep / Ceming Ketua Karang Taruna Telukjaya',
+          'Bpk. Sanwani - Ketua Karang Taruna GARDA SAKTI SEKATA Kec. Pakisjaya',
+          'Bpk. L. H. Napri - Kades Desa Telukbuyung',
+          'Bpk. L. Naja Nurjaya, SE., SH (Ketua APDESI Pakisjaya/Kades Telagajaya)',
+          'Bpk. L. Nursan - Kades Desa Telukjaya',
+          'Bpk. L. Samsudin - Kades Desa Tanah Baru',
+          'Bpk. L. Hasan Saepudin - Kades Desa Solokan',
+          'Bpk. L. Jujun Junaedi - Kades Desa Tanjungbungin',
+          'Bpk. L. Helen Aini Syifa - Kades Desa Tanjungmekar',
+          'Bpk. L. Karyo - Kades Desa Tanjungpakis',
+          'Bpk. H. Robi, SH - Kades Terpilih Desa Tanjungpakis',
+          'Bpk. H. Manin - Kades Terpilih Desa Solokan',
+          'Bpk. Jrt. Nuralim - Telukbuyung',
+          'Bpk. Sekdes - Sekecamatan Pakisjaya',
+          'Kaur dan Kasi - Sekecamatan Pakisjaya',
+          'Ketua dan Anggota BPD - Sekecamatan Pakisjaya',
+          'Bpk. Sohi - Telagaherang',
+          'Bpk. Yasin - Segaran',
+          'Bpk. Dadi (Orangtua) - Tanjungpakis',
+          'Bpk. Enggin (Orangtua) - Tanjungpakis',
+          'Bpk. H. Tarman - Direktur PT. CMP',
+          'Bpk. Ust. Urip (Kakak) - Tanjungpakis',
+          'Bpk. Samin (Kakak) - Tanjungpakis',
+          'Bpk. Ongkin (Adik) - Tanjungpakis',
+          'Bpk. H. Rajan - Tanjungpakis',
+          'Bpk. Dadang / Dewi Pesisir Pakis',
+          'Bpk. Yaming - Tanjungpakis',
+          'Bpk. Jrt. Empud - Pakisjaya',
+          'Bpk. Aji Anda Putra Balen - Telukbuyung',
+          'Bos Legod Tim TABRAK TERUS',
+          'Segenap Kel. Besar Seniman SEPATU Pakisjaya',
+          'Segenap Kel. Besar Soundmen Pesisir Karawang',
+          'Segenap Kel. Besar Seniman PSBB Batujaya',
+          'Segenap Kel. Besar Seniman SMG Muaragembong',
+          'Segenap Kel. Besar Seniman MCB Cabangbungin',
+          'Segenap Kel. Besar Girik Laut',
+          'Segenap Kel. Besar Timses L. Janur Hasan',
+          'Segenap Kel. Besar Aliansi Pemuda Telukbuyung',
+          'Para Simpatisan'
+        ]
+      },
+      turutWilayah: {
+        title: 'Turut Mengundang - Keluarga & Pejabat Wilayah (Halaman Dalam)',
+        items: [
+          'Bpk. H. Mulyana HE, SIP - (Kakak)',
+          'Bpk. H. Jaenudin (Orangtua)',
+          'Bpk. H. Jamsih - (Adik)',
+          'Bpk. H. Rohmat - (Paman)',
+          'Bpk. Acep - (Paman)',
+          'Bpk. H. Abdul Rohman - (Kakak)',
+          'Bpk. H. Salim - Pegadungan',
+          "Bpk. Boss Pe'el - Anteb Jaya",
+          'Bpk. Boss Nana - Boss Limbah',
+          'Bpk. Kambon - Ketum Anteb Jaya',
+          'Bpk. H. Suparjo, S.Pd., M.Pd - Kepsek SD Negeri Tanjung Pakis',
+          'Bpk. Ferry Muharam, SH., M.H - Camat Pakisjaya',
+          'Bpk. Dekky Susandi Irmansyah Effendi, S.STP - Sekcam Pakisjaya',
+          'Bpk. Saefurohman, SH - Kapolsek Pakisjaya & Staff Jajaran'
+        ]
+      }
+    };
+
+    let currentTabKey = 'pengangkat';
+    const familyListEl = document.getElementById('familyListContainer');
+    const activeCatTitleEl = document.getElementById('activeCategoryTitle');
+    const activeCatCountEl = document.getElementById('activeCategoryCount');
+    const searchInputEl = document.getElementById('inviteeSearchInput');
+    const clearSearchBtnEl = document.getElementById('clearSearchBtn');
+
+    function renderFamilyList() {
+      const query = searchInputEl.value.trim().toLowerCase();
+
+      if (query.length > 0) {
+        clearSearchBtnEl.classList.remove('hidden');
+        const results = [];
+        Object.keys(familyCategories).forEach((key) => {
+          const cat = familyCategories[key];
+          cat.items.forEach((person) => {
+            if (person.toLowerCase().includes(query)) {
+              results.push({ person, category: cat.title });
+            }
+          });
+        });
+
+        activeCatTitleEl.textContent = `Hasil Pencarian: "${searchInputEl.value.trim()}"`;
+        activeCatCountEl.textContent = `${results.length} Ditemukan`;
+
+        if (results.length === 0) {
+          familyListEl.innerHTML = `<li class="col-span-full text-center py-6 text-charcoal-700 italic">Tidak ditemukan nama yang cocok dengan kata kunci tersebut.</li>`;
+          return;
+        }
+
+        familyListEl.innerHTML = results.map((item) => `
+          <li class="flex items-start gap-2.5 bg-white border border-gold-400/40 rounded-xl px-3.5 py-2.5 shadow-2xs">
+            <i class="fa-solid fa-star text-maroon-700 text-[10px] mt-1.5 shrink-0"></i>
+            <div>
+              <span class="font-semibold text-charcoal-900 block">${item.person}</span>
+              <span class="text-[10px] text-gold-700 font-bold uppercase tracking-wide">${item.category}</span>
+            </div>
+          </li>
+        `).join('');
+      } else {
+        clearSearchBtnEl.classList.add('hidden');
+        const category = familyCategories[currentTabKey];
+        activeCatTitleEl.textContent = category.title;
+        activeCatCountEl.textContent = `${category.items.length} Nama`;
+
+        familyListEl.innerHTML = category.items.map((person, index) => `
+          <li class="flex items-start gap-2.5 bg-white border border-gold-400/30 rounded-xl px-3.5 py-2 hover:border-gold-400 transition">
+            <span class="text-[11px] font-extrabold text-maroon-700 min-w-[22px] mt-0.5">${index + 1}.</span>
+            <span class="font-medium text-charcoal-900 leading-snug">${person}</span>
+          </li>
+        `).join('');
+      }
+    }
+
+    document.querySelectorAll('.family-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        searchInputEl.value = '';
+        currentTabKey = btn.getAttribute('data-tab');
+
+        document.querySelectorAll('.family-tab').forEach((b) => {
+          b.className = 'family-tab px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-ivory-100 text-charcoal-800 hover:bg-ivory-200 border border-gold-400/50';
+        });
+        btn.className = 'family-tab active px-3.5 sm:px-4 py-2.5 rounded-full text-xs font-bold transition cursor-pointer bg-maroon-700 text-white shadow';
+
+        renderFamilyList();
+      });
+    });
+
+    searchInputEl.addEventListener('input', renderFamilyList);
+    clearSearchBtnEl.addEventListener('click', () => {
+      searchInputEl.value = '';
+      renderFamilyList();
+      searchInputEl.focus();
+    });
+
+    renderFamilyList();
+
+    // ---------------------------------------------------------
+    // 8. BUKU TAMU & KONFIRMASI KEHADIRAN (RSVP + LOCALSTORAGE)
+    // ---------------------------------------------------------
+    const STORAGE_KEY = 'wedding_rsvp_herlinda_heru_2026_v2';
+
+    const defaultWishes = [
+      {
+        name: 'Bpk. Janur Hasan (Kades Telukbuyung Terpilih)',
+        status: 'Hadir',
+        guests: '2 Orang',
+        message: 'Selamat menempuh hidup baru untuk Ananda Herlinda Rofifah & Heru Susilo. Semoga menjadi keluarga yang Sakinah, Mawaddah, Warahmah. Sukses selalu untuk hajat Bpk. H. Atim HE & keluarga.',
+        time: 'Baru saja'
+      },
+      {
+        name: 'Keluarga Besar New RDK Musik',
+        status: 'Hadir',
+        guests: 'Rombongan',
+        message: 'Barakallahu lakuma wa baraka alaikuma wa jama’a bainakuma fi khair. Semoga langgeng sampai kakek nenek dan selalu dilimpahkan keberkahan.',
+        time: '1 jam lalu'
+      },
+      {
+        name: 'Perangkat Desa Telukbuyung & Tanjungpakis',
+        status: 'Hadir',
+        guests: '3-4 Orang (Keluarga)',
+        message: 'Turut berbahagia atas pernikahan putri tercinta Bpk. Sekdes H. Atim HE & Ibu Hj. Anita. Insya Allah kami siap hadir memberikan doa restu.',
+        time: '3 jam lalu'
+      }
+    ];
+
+    function loadWishes() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {
+        console.warn('Gagal membaca localStorage:', e);
+      }
+      return defaultWishes;
+    }
+
+    function saveWishes(wishes) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(wishes));
+      } catch (e) {
+        console.warn('Gagal menyimpan ke localStorage:', e);
+      }
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    function renderWishes() {
+      const wishes = loadWishes();
+      const listEl = document.getElementById('wishesList');
+      const counterEl = document.getElementById('wishesCounter');
+
+      if (!listEl || !counterEl) return;
+      counterEl.textContent = `${wishes.length} Ucapan`;
+
+      listEl.innerHTML = wishes.map((item) => {
+        let badgeClass = 'bg-emerald-50 text-emerald-700 border-emerald-200';
+        let badgeIcon = 'fa-circle-check';
+        if (item.status === 'Berhalangan Hadir') {
+          badgeClass = 'bg-rose-50 text-rose-700 border-rose-200';
+          badgeIcon = 'fa-circle-xmark';
+        } else if (item.status === 'Ragu-ragu') {
+          badgeClass = 'bg-amber-50 text-amber-700 border-amber-200';
+          badgeIcon = 'fa-circle-question';
+        }
+
+        return `
+          <div class="bg-ivory-50 border border-gold-400/40 rounded-2xl p-4 shadow-2xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <h5 class="font-serif font-bold text-sm sm:text-base text-charcoal-900">
+                ${escapeHtml(item.name)}
+              </h5>
+              <div class="flex items-center gap-1.5">
+                <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${badgeClass}">
+                  <i class="fa-solid ${badgeIcon}"></i>
+                  ${escapeHtml(item.status)}
+                </span>
+                ${item.guests ? `<span class="text-[10px] font-semibold bg-ivory-200 text-charcoal-800 px-2 py-0.5 rounded-full">${escapeHtml(item.guests)}</span>` : ''}
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-charcoal-800 leading-relaxed">
+              "${escapeHtml(item.message)}"
+            </p>
+            <span class="block mt-2 text-[10px] text-charcoal-700/75 font-medium">
+              <i class="fa-regular fa-clock mr-1"></i>${escapeHtml(item.time || 'Baru saja')}
+            </span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('rsvpForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nameVal = document.getElementById('senderName').value.trim();
+      const statusVal = document.getElementById('attendanceStatus').value;
+      const guestsVal = document.getElementById('guestCount').value;
+      const msgVal = document.getElementById('senderMessage').value.trim();
+
+      if (!nameVal || !msgVal) return;
+
+      const nowStr = new Date().toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+
+      const currentWishes = loadWishes();
+      currentWishes.unshift({
+        name: nameVal,
+        status: statusVal,
+        guests: guestsVal,
+        message: msgVal,
+        time: nowStr
+      });
+
+      saveWishes(currentWishes);
+      renderWishes();
+
+      document.getElementById('senderMessage').value = '';
+      showToast('Terima kasih! Ucapan & konfirmasi kehadiran Anda telah tersimpan.');
+    });
+
+    renderWishes();
+
+    // ---------------------------------------------------------
+    // 9. GENERATOR LINK UNDANGAN WHATSAPP (?to=Nama+Tamu)
+    // ---------------------------------------------------------
+    const customGuestInput = document.getElementById('customGuestInput');
+    const generatedLinkOutput = document.getElementById('generatedLinkOutput');
+
+    function updateGeneratedLink() {
+      const baseUrl = window.location.href.split('?')[0].split('#')[0];
+      const rawName = customGuestInput.value.trim();
+      if (!rawName) {
+        generatedLinkOutput.value = baseUrl;
+        return;
+      }
+      const encodedName = encodeURIComponent(rawName).replace(/%20/g, '+');
+      generatedLinkOutput.value = `${baseUrl}?to=${encodedName}`;
+    }
+
+    customGuestInput.addEventListener('input', updateGeneratedLink);
+    updateGeneratedLink();
+
+    document.getElementById('copyLinkBtn').addEventListener('click', () => {
+      generatedLinkOutput.select();
+      generatedLinkOutput.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        showToast('Link undangan personal berhasil disalin!');
+      } catch (err) {
+        showToast('Silakan salin link dari kotak di atas.');
+      }
+    });
+
+    document.getElementById('shareWaBtn').addEventListener('click', () => {
+      const guestLabel = customGuestInput.value.trim() || 'Bapak/Ibu/Saudara/i';
+      const inviteUrl = generatedLinkOutput.value;
+
+      const waText =
+        `Assalamu’alaikum Wr. Wb.\n\n` +
+        `Kepada Yth.\n*${guestLabel}*\nDi Tempat\n\n` +
+        `Dengan mengharap Rahmat dan Ridho Allah SWT. kami bermaksud menyelenggarakan Tasyakuran Pernikahan Anak kami:\n\n` +
+        `*HERLINDA ROFIFAH*\n(Putri Ke 2 Bpk. H. Atim HE & Ibu Hj. Anita)\n` +
+        `dengan\n` +
+        `*HERU SUSILO*\n(Putra Ke 2 Bpk. Ripin & Ibu Tirah)\n\n` +
+        `📅 *Hari/Tanggal:* Sabtu Malam Minggu, 19 - 20 Desember 2026 (10 - 11 Rajab 1448 H)\n` +
+        `📍 *Alamat:* Dusun Pakis I RT.002 RW. 005, Desa Tanjungpakis Kec. Pakisjaya - Karawang\n` +
+        `🎶 *Hiburan:* DANGDUT FULL — NEW RDK MUSIK\n\n` +
+        `Buka undangan digital selengkapnya melalui tautan berikut:\n${inviteUrl}\n\n` +
+        `Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i. berkenan hadir untuk memberikan doa restu kepada kami.\n\n` +
+        `Wassalamu’alaikum Wr. Wb.\n` +
+        `Hormat Kami,\n*BPK. H. ATIM HE & IBU HJ. ANITA* Sekeluarga`;
+
+      const waUrl = `https://wa.me/?text=${encodeURIComponent(waText)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // ---------------------------------------------------------
+    // 10. ANIMASI REVEAL SAAT SCROLL
+    // ---------------------------------------------------------
+    function triggerRevealCheck() {
+      const reveals = document.querySelectorAll('.reveal');
+      const windowHeight = window.innerHeight;
+      reveals.forEach((el) => {
+        const elementTop = el.getBoundingClientRect().top;
+        if (elementTop < windowHeight - 50) {
+          el.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', triggerRevealCheck);
+    window.addEventListener('load', triggerRevealCheck);
+  </script>
+</body>
+</html>
